@@ -1,0 +1,9 @@
+{"slides": [
+{"tipo": "capa", "tag": "Metabolismo", "titulo": "Seu metabolismo *desacelera* aos 30?", "sub": "Quando mediram de verdade, a resposta foi outra."},
+{"tipo": "texto", "tag": "A crença", "titulo": "A culpa sempre cai na *idade*.", "corpo": "Ganhou peso depois dos 30 ou dos 40? A explicação mais comum é que o metabolismo ficou lento.\n\nSó que, quando mediram o gasto de energia de milhares de pessoas, essa ideia não se confirmou."},
+{"tipo": "texto", "tag": "O que pesa na conta", "titulo": "Quem gasta é o *corpo*.", "corpo": "Quanto você gasta por dia depende muito do tamanho do corpo, principalmente da massa magra: tudo que não é gordura, como músculos, órgãos e ossos.\n\nPor isso a comparação justa é entre corpos de tamanho parecido."},
+{"tipo": "imagem", "tag": "Ao longo da vida", "titulo": "Dos 20 aos 60, quase *nada muda*.", "imagem": "esquema-idade.png", "legenda": ""},
+{"tipo": "texto", "tag": "Depois dos 60", "titulo": "Aí sim, uma *queda lenta*.", "corpo": "O gasto cai um pouco a cada ano. Por volta dos 90, fica cerca de um quarto abaixo do de um adulto de meia-idade.\n\nParte disso vem da perda de massa magra. Outra parte parece vir dos próprios órgãos, que passam a gastar menos."},
+{"tipo": "lista", "tag": "Na prática", "titulo": "Músculo conta a *favor*.", "itens": ["A massa magra é o que mais explica quanto você gasta por dia", "Treino de força ajuda a ganhar massa magra, inclusive depois dos 50", "Se o peso subiu, olhe para alimentação, sono e movimento antes de culpar a idade"]},
+{"tipo": "final", "titulo": "A idade pesa *menos* do que parece.", "corpo": "Dos 20 aos 60, o metabolismo quase não muda. As referências estão na legenda.", "cta": "Manda pra quem culpa a idade"}
+]}
