@@ -1,0 +1,9 @@
+{"slides": [
+{"tipo": "capa", "tag": "Metabolismo e treino", "titulo": "O treino gastou 300 calorias. Seu dia gastou *300 a mais*?", "sub": "Quando mediram na vida real, a conta não fechou."},
+{"tipo": "texto", "tag": "A conta de sempre", "titulo": "Parece só *somar*.", "corpo": "Muita gente pensa assim: se o treino gastou 300 calorias, o dia inteiro gastou 300 a mais.\n\nO relógio e o aplicativo fazem essa conta. O corpo, nem sempre."},
+{"tipo": "texto", "tag": "O que se mediu", "titulo": "O corpo *compensa* uma parte.", "corpo": "Em média, pouco mais de um quarto do que se gasta na atividade some da conta do dia.\n\nO corpo passa a gastar menos em repouso, com o funcionamento básico que te mantém vivo enquanto está parado."},
+{"tipo": "imagem", "tag": "Na prática", "titulo": "Quanto sobra de um treino de *300 calorias*.", "imagem": "grafico-compensacao.png", "legenda": "Estimativa de gasto extra no dia, a partir das médias medidas."},
+{"tipo": "texto", "tag": "Um detalhe", "titulo": "Com mais gordura, a economia é *maior*.", "corpo": "Em quem tinha mais gordura corporal, o corpo compensou quase metade do gasto da atividade. Em quem tinha menos, uns 30%.\n\nAinda não se sabe o que vem primeiro: a gordura ou essa economia."},
+{"tipo": "lista", "tag": "Então treinar adianta?", "titulo": "Adianta. Só não é *matemática* simples.", "itens": ["O treino aumenta o gasto, mas menos do que a soma promete", "Aeróbico ajudou mais a perder gordura", "Musculação ajudou mais a ganhar músculo", "Juntar os dois fez as duas coisas", "A alimentação continua fazendo parte da conta"]},
+{"tipo": "final", "titulo": "O treino *conta*, mas não soma tudo.", "corpo": "Saber disso evita frustração com a balança e ajuda a ajustar o plano. As referências estão na legenda.", "cta": "Manda pra quem confia no relógio"}
+]}
