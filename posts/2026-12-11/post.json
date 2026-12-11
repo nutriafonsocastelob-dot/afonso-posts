@@ -1,0 +1,10 @@
+{"slides": [
+{"tipo": "capa", "tag": "Composição corporal", "titulo": "Canetas para emagrecer: quanto do peso perdido é *músculo*?"},
+{"tipo": "texto", "tag": "O que sai na balança", "titulo": "Não sai só *gordura*.", "corpo": "Quando o peso cai, vai junto uma parte da massa magra: músculo, água, órgãos e tudo o que não é gordura.\n\nIsso acontece com remédio, com dieta e com cirurgia."},
+{"tipo": "imagem", "tag": "O que se mediu", "titulo": "Do peso perdido, quanto era *gordura*?", "imagem": "grafico-peso-perdido.png", "legenda": "Médias medidas com exame de composição corporal, arredondadas."},
+{"tipo": "texto", "tag": "Um detalhe", "titulo": "Massa magra não é só *músculo*.", "corpo": "Mais ou menos metade da massa magra é músculo. O resto é água, órgãos e outros tecidos.\n\nCom a semaglutida, a estimativa é que uns 20% do peso perdido tenham sido músculo."},
+{"tipo": "texto", "tag": "É culpa do remédio?", "titulo": "A proporção é parecida com a de uma *dieta*.", "corpo": "Perder muito peso costuma levar um pouco de músculo junto, seja com remédio, dieta muito restrita ou cirurgia.\n\nO cuidado extra vem do apetite: com pouca fome, a proteína do prato também cai."},
+{"tipo": "lista", "tag": "Mais atenção", "titulo": "Quem precisa de mais *cuidado*.", "itens": ["Pessoas mais velhas", "Mulheres na menopausa", "Quem passa o dia parado", "Quem não faz musculação"]},
+{"tipo": "lista", "tag": "Na prática", "titulo": "O que ajuda a *preservar* o músculo.", "itens": ["Musculação com regularidade", "Proteína nas refeições, mesmo com pouca fome", "Não cortar comida demais", "Acompanhamento com médico e nutricionista"]},
+{"tipo": "final", "titulo": "A caneta tira peso. Treino e prato cuidam do *músculo*.", "corpo": "Remédio para emagrecer só com prescrição médica. As referências estão na legenda.", "cta": "Manda pra quem está usando caneta"}
+]}
