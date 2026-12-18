@@ -1,0 +1,57 @@
+{
+"slides": [
+{
+"tipo": "capa",
+"tag": "Performance",
+"titulo": "O suco de beterraba depende das *bactérias* da sua boca."
+},
+{
+"tipo": "texto",
+"tag": "O que tem na beterraba",
+"titulo": "O segredo é o *nitrato*.",
+"corpo": "Beterraba e folhas verdes, como rúcula e espinafre, têm bastante nitrato.\n\nSozinho, ele faz pouco. Para ser útil ao músculo, ele precisa ser transformado no corpo, e a boca faz parte desse caminho."
+},
+{
+"tipo": "imagem",
+"tag": "Passo a passo",
+"titulo": "O *caminho* do nitrato.",
+"imagem": "esquema-nitrato.png",
+"legenda": "Sem as bactérias da boca, bem menos nitrato vira nitrito."
+},
+{
+"tipo": "texto",
+"tag": "Um detalhe",
+"titulo": "O enxaguante pode cortar esse *caminho*.",
+"corpo": "Antisséptico bucal usado todo dia derruba as bactérias que fazem essa troca.\n\nResultado: sobra bem menos nitrito no sangue, e a pressão chegou a subir um pouco."
+},
+{
+"tipo": "texto",
+"tag": "No treino",
+"titulo": "Mais sangue chegando e menos *oxigênio* gasto.",
+"corpo": "O óxido nítrico abre os vasos e ajuda o músculo a trabalhar.\n\nEm parte das pesquisas, o mesmo esforço passou a gastar menos oxigênio, e as pessoas aguentaram mais tempo até cansar."
+},
+{
+"tipo": "texto",
+"tag": "Quanto ajuda",
+"titulo": "Um efeito real, mas *pequeno*.",
+"corpo": "Ajuda mais quando o teste é aguentar o esforço até cansar, e em quem não é atleta de ponta.\n\nEm provas contra o relógio, o ganho quase some. Em atletas de resistência de elite, quase não aparece."
+},
+{
+"tipo": "lista",
+"tag": "Na prática",
+"titulo": "Se quiser *testar*:",
+"itens": [
+"O que se testa é suco concentrado, não uma beterraba no prato",
+"Nos estudos, o melhor resultado veio com o suco tomado 2 a 3 horas antes",
+"Enxaguante receitado pelo dentista não se corta por conta própria",
+"Converse com seu nutricionista antes de usar como suplemento"
+]
+},
+{
+"tipo": "final",
+"titulo": "A beterraba ajuda um pouco, e a sua boca faz *parte* disso.",
+"corpo": "As referências estão na legenda.",
+"cta": "Manda pra quem toma suco de beterraba"
+}
+]
+}
