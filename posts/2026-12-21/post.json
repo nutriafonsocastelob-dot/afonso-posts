@@ -2,57 +2,56 @@
 "slides": [
 {
 "tipo": "capa",
-"tag": "Metabolismo",
-"titulo": "Seu músculo fabrica mais *mitocôndrias* em poucas semanas.",
-"sub": "E o jeito de treinar muda essa resposta."
+"tag": "Nutrição pro treino",
+"titulo": "Proteína antes de dormir: o músculo *aproveita* a noite?"
 },
 {
 "tipo": "texto",
-"tag": "O que são",
-"titulo": "As *usinas* do músculo.",
-"corpo": "Mitocôndrias são pequenas estruturas dentro da célula que usam oxigênio pra transformar gordura e carboidrato em energia.\n\nSão elas que sustentam o esforço contínuo: uma corrida, um pedal, um treino longo."
-},
-{
-"tipo": "texto",
-"tag": "Quão rápido",
-"titulo": "Em duas semanas já *muda*.",
-"corpo": "Com seis ou sete sessões de treino intervalado, a quantidade de mitocôndrias no músculo já sobe algo entre 25% e 35%.\n\nO músculo responde ao esforço construindo mais usinas."
+"tag": "A ideia",
+"titulo": "A noite é um *jejum* longo.",
+"corpo": "Entre o jantar e o café da manhã, o corpo passa muitas horas sem comida.\n\nA pergunta foi simples: se a pessoa tomar proteína logo antes de deitar, o corpo usa isso durante o sono?"
 },
 {
 "tipo": "imagem",
-"tag": "Contínuo ou intervalado",
-"titulo": "Os *intervalos* deram mais mitocôndrias.",
-"imagem": "esquema-intervalos.png",
-"legenda": "Entre os blocos, a pausa é leve. No fim, o trabalho é o mesmo."
+"tag": "Como foi feito",
+"titulo": "Uma noite com *matéria-prima*.",
+"imagem": "esquema-noite.png",
+"legenda": "O músculo continua recebendo peças durante o sono."
 },
 {
 "tipo": "texto",
-"tag": "Por que",
-"titulo": "A *intensidade* manda o recado.",
-"corpo": "Esforço mais forte mexe mais com o equilíbrio de energia da célula. Esse aperto é o sinal pra fabricar mitocôndrias.\n\nPor isso tiros bem fortes, em pouco tempo, chegam a um ganho parecido com o de um treino longo e moderado."
+"tag": "O que se viu",
+"titulo": "Ela é *digerida* enquanto você dorme.",
+"corpo": "Os aminoácidos, as peças que formam a proteína, subiram no sangue ao longo da noite.\n\nNo músculo, a construção de proteína ficou cerca de um quinto maior do que sem ela."
 },
 {
 "tipo": "texto",
-"tag": "Tem nuance",
-"titulo": "O volume também *conta*.",
-"corpo": "Parte das pesquisas liga o volume de treino à quantidade de mitocôndrias, e a intensidade ao quanto elas trabalham.\n\nOs métodos de medida variam, e esse peso de cada um ainda está em discussão."
+"tag": "E o sono?",
+"titulo": "O sono não *piorou*.",
+"corpo": "A proteína à noite não mudou o tempo pra pegar no sono nem a qualidade dele.\n\nE a fome no café da manhã seguinte continuou a mesma."
+},
+{
+"tipo": "texto",
+"tag": "O detalhe",
+"titulo": "Horário ou *total* do dia?",
+"corpo": "Em boa parte das pesquisas, quem tomou a proteína à noite acabou comendo mais proteína no dia.\n\nAinda não dá pra saber se o ganho vem do horário ou só de comer mais proteína no total."
 },
 {
 "tipo": "lista",
 "tag": "Na prática",
-"titulo": "O que levar pro *treino*:",
+"titulo": "Pra quem *treina*:",
 "itens": [
-"Pouco tempo? Blocos fortes rendem bem",
-"Treino longo e leve continua tendo seu papel",
-"Misturar os dois faz sentido pra maioria",
-"Intensidade alta pede progressão e liberação médica"
+"Primeiro, garanta a proteína do dia inteiro",
+"Se ficar faltando, a última refeição é um bom lugar",
+"Nos estudos: de 20 a 40 g, perto da hora de deitar",
+"A quantidade certa pra você se ajusta na consulta"
 ]
 },
 {
 "tipo": "final",
-"titulo": "Seu músculo se adapta ao *recado* que você manda.",
+"titulo": "A noite também pode *trabalhar* pro músculo.",
 "corpo": "As referências estão na legenda.",
-"cta": "Manda pra quem treina com você"
+"cta": "Manda pra quem treina à noite"
 }
 ]
 }

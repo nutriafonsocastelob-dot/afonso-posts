@@ -1,14 +1,14 @@
-Mitocôndria é a parte da célula que usa oxigênio pra tirar energia da gordura e do carboidrato. Quem treina resistência depende muito delas, e o músculo consegue aumentar a quantidade delas bem rápido.
+Entre o jantar e o café da manhã o corpo passa horas sem comida, e é justo nesse período que muita gente está se recuperando do treino da noite. Um grupo da Universidade de Maastricht, na Holanda, resolveu testar o que acontece quando a proteína entra logo antes de deitar.
 
-Uma revisão sobre treino intervalado mostra que seis ou sete sessões já elevam os marcadores de mitocôndria no músculo em uns 25 a 35%. A explicação dos autores é que o sinal pra fabricar mitocôndria depende bastante da intensidade: quanto mais forte o esforço, maior o aperto de energia dentro da célula.
+No primeiro estudo, 16 rapazes treinaram musculação à noite, fizeram uma refeição com proteína e carboidrato e, perto de dormir, tomaram 40 g de caseína (a principal proteína do leite) ou uma bebida sem proteína. A caseína foi digerida durante o sono, os aminoácidos subiram no sangue e o corpo fechou a noite construindo mais proteína do que quebrando. No músculo, a síntese de proteína ficou uns 22% maior, mas essa diferença ficou no limite da significância estatística. Foi uma noite só, com pouca gente.
 
-Tem um estudo bem curioso sobre isso. Dez rapazes ativos pedalaram usando uma perna de cada vez, durante duas semanas. Uma perna fez 30 minutos contínuos e moderados, a outra fez blocos de 5 minutos mais fortes com pausas leves, e as duas fizeram exatamente o mesmo trabalho total. A perna dos intervalos terminou com mais atividade das enzimas da mitocôndria e mais capacidade de usar oxigênio. Vale a ressalva: foi um estudo pequeno, curto e só com homens jovens.
+Depois vieram outros estudos. Neles, a proteína à noite não atrapalhou o sono nem tirou a fome do café da manhã. Em jovens que treinaram por 12 semanas, quem tomou proteína antes de dormir ganhou mais músculo e força do que quem tomou placebo. Em idosos, o resultado foi fraco.
 
-Isso não quer dizer que o treino longo perdeu a vez. Outras pesquisas ligam o volume de treino a ter mais mitocôndrias e a intensidade a fazê-las trabalhar melhor, e a forma de medir varia muito entre os estudos. Na prática, misturar os dois costuma ser o caminho mais completo, e treino intenso pede progressão e liberação médica.
+Tem um porém importante. Uma revisão sistemática brasileira lembra que, em vários desses estudos, o grupo da proteína noturna acabou comendo mais proteína no dia. Então ainda não dá pra separar o efeito do horário do efeito de simplesmente comer mais proteína. Pra quem treina, a prioridade continua sendo bater a proteína do dia. Se ficar faltando, a última refeição é um bom lugar pra completar.
 
-Salva pra lembrar quando for montar o treino de 2027.
+Salva pra lembrar na hora do lanche da noite.
 
 Referências
-MacInnis MJ et al. J Physiol, 2017. doi.org/10.1113/JP272570
-MacInnis MJ, Gibala MJ. J Physiol, 2017. doi.org/10.1113/JP273196
-Hughes DC et al. Cold Spring Harb Perspect Med, 2018. doi.org/10.1101/cshperspect.a029769
+Res PT et al. Med Sci Sports Exerc, 2012. doi.org/10.1249/MSS.0b013e31824cc363
+Snijders T et al. Front Nutr, 2019. doi.org/10.3389/fnut.2019.00017
+Reis CEG et al. J Sci Med Sport, 2021. doi.org/10.1016/j.jsams.2020.07.016
