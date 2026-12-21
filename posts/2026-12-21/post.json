@@ -2,56 +2,57 @@
 "slides": [
 {
 "tipo": "capa",
-"tag": "Nutrição pro treino",
-"titulo": "Proteína antes de dormir: o músculo *aproveita* a noite?"
+"tag": "Metabolismo",
+"titulo": "No treino, seu músculo solta uma molécula que mexe na *gordura da barriga*.",
+"sub": "E ela tem fama de vilã."
 },
 {
 "tipo": "texto",
-"tag": "A ideia",
-"titulo": "A noite é um *jejum* longo.",
-"corpo": "Entre o jantar e o café da manhã, o corpo passa muitas horas sem comida.\n\nA pergunta foi simples: se a pessoa tomar proteína logo antes de deitar, o corpo usa isso durante o sono?"
+"tag": "Músculo que fala",
+"titulo": "O músculo também *manda* recados.",
+"corpo": "Quando contrai, o músculo solta substâncias no sangue que agem em outros órgãos, como um hormônio.\n\nElas se chamam miocinas. A mais estudada é a interleucina-6, a IL-6."
+},
+{
+"tipo": "texto",
+"tag": "A fama",
+"titulo": "Uma molécula com *duas* caras.",
+"corpo": "A IL-6 é conhecida como sinal de inflamação. Ela costuma aparecer alta em pessoas com obesidade e diabetes tipo 2.\n\nNo treino, o contexto é outro: quem produz é o próprio músculo, durante o esforço."
 },
 {
 "tipo": "imagem",
-"tag": "Como foi feito",
-"titulo": "Uma noite com *matéria-prima*.",
-"imagem": "esquema-noite.png",
-"legenda": "O músculo continua recebendo peças durante o sono."
+"tag": "Quanto sobe",
+"titulo": "Quanto mais longo o esforço, mais ela *sobe*.",
+"imagem": "esquema-il6.png",
+"legenda": "Aumento da IL-6 no sangue, comparado ao repouso."
 },
 {
 "tipo": "texto",
-"tag": "O que se viu",
-"titulo": "Ela é *digerida* enquanto você dorme.",
-"corpo": "Os aminoácidos, as peças que formam a proteína, subiram no sangue ao longo da noite.\n\nNo músculo, a construção de proteína ficou cerca de um quinto maior do que sem ela."
+"tag": "O teste",
+"titulo": "Bloquearam a IL-6. A gordura *não saiu*.",
+"corpo": "Gordura visceral é a que fica dentro do abdômen, entre os órgãos.\n\nCom a IL-6 funcionando, 12 semanas de bicicleta reduziram cerca de 8% dela. Com um remédio bloqueando a IL-6, essa redução sumiu."
 },
 {
 "tipo": "texto",
-"tag": "E o sono?",
-"titulo": "O sono não *piorou*.",
-"corpo": "A proteína à noite não mudou o tempo pra pegar no sono nem a qualidade dele.\n\nE a fome no café da manhã seguinte continuou a mesma."
-},
-{
-"tipo": "texto",
-"tag": "O detalhe",
-"titulo": "Horário ou *total* do dia?",
-"corpo": "Em boa parte das pesquisas, quem tomou a proteína à noite acabou comendo mais proteína no dia.\n\nAinda não dá pra saber se o ganho vem do horário ou só de comer mais proteína no total."
+"tag": "Por que",
+"titulo": "Ela ajuda a *soltar* gordura.",
+"corpo": "A IL-6 que vem do músculo estimula a quebra da gordura guardada, que vira combustível.\n\nE o fôlego melhorou do mesmo jeito com ou sem o bloqueio: a IL-6 pesou na gordura, não no condicionamento."
 },
 {
 "tipo": "lista",
 "tag": "Na prática",
-"titulo": "Pra quem *treina*:",
+"titulo": "O que isso *muda*:",
 "itens": [
-"Primeiro, garanta a proteína do dia inteiro",
-"Se ficar faltando, a última refeição é um bom lugar",
-"Nos estudos: de 20 a 40 g, perto da hora de deitar",
-"A quantidade certa pra você se ajusta na consulta"
+"O treino age na gordura por sinais, não só pelas calorias gastas",
+"IL-6 alta o tempo todo não é a mesma coisa que a IL-6 do treino",
+"Isso não vira remédio nem suplemento pra emagrecer",
+"É um achado novo, com poucas pessoas: vale como pista"
 ]
 },
 {
 "tipo": "final",
-"titulo": "A noite também pode *trabalhar* pro músculo.",
+"titulo": "Treinar também é mandar *recado* pro resto do corpo.",
 "corpo": "As referências estão na legenda.",
-"cta": "Manda pra quem treina à noite"
+"cta": "Manda pra quem treina só pra gastar caloria"
 }
 ]
 }

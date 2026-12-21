@@ -1,14 +1,13 @@
-Entre o jantar e o café da manhã o corpo passa horas sem comida, e é justo nesse período que muita gente está se recuperando do treino da noite. Um grupo da Universidade de Maastricht, na Holanda, resolveu testar o que acontece quando a proteína entra logo antes de deitar.
+A gente costuma pensar no treino só como gasto de calorias. Só que o músculo, quando contrai, também solta substâncias no sangue que conversam com outros órgãos. Uma delas é a interleucina-6, a IL-6, mais conhecida como marcador de inflamação.
 
-No primeiro estudo, 16 rapazes treinaram musculação à noite, fizeram uma refeição com proteína e carboidrato e, perto de dormir, tomaram 40 g de caseína (a principal proteína do leite) ou uma bebida sem proteína. A caseína foi digerida durante o sono, os aminoácidos subiram no sangue e o corpo fechou a noite construindo mais proteína do que quebrando. No músculo, a síntese de proteína ficou uns 22% maior, mas essa diferença ficou no limite da significância estatística. Foi uma noite só, com pouca gente.
+No começo dos anos 2000, um grupo de pesquisadores na Dinamarca mostrou que, durante o exercício, quem produz a IL-6 é o próprio músculo. Ela sobe pouco num esforço curto e chega a umas 100 vezes o valor de repouso depois de uma maratona. A subida acompanha a duração do esforço e é maior quando o músculo está com pouco glicogênio, o carboidrato guardado nele. Nesse contexto, ela age como um hormônio e estimula a quebra da gordura guardada.
 
-Depois vieram outros estudos. Neles, a proteína à noite não atrapalhou o sono nem tirou a fome do café da manhã. Em jovens que treinaram por 12 semanas, quem tomou proteína antes de dormir ganhou mais músculo e força do que quem tomou placebo. Em idosos, o resultado foi fraco.
+Em 2019, pesquisadores do mesmo grupo fizeram o teste mais curioso. Separaram 53 adultos com gordura abdominal em quatro grupos, com ou sem treino de bicicleta, e com ou sem tocilizumabe, um remédio de artrite reumatoide que bloqueia a IL-6. Depois de 12 semanas, quem treinou sem o remédio perdeu uns 8% da gordura visceral, a que fica entre os órgãos. Quem treinou com a IL-6 bloqueada não perdeu. O fôlego melhorou igual nos dois casos.
 
-Tem um porém importante. Uma revisão sistemática brasileira lembra que, em vários desses estudos, o grupo da proteína noturna acabou comendo mais proteína no dia. Então ainda não dá pra separar o efeito do horário do efeito de simplesmente comer mais proteína. Pra quem treina, a prioridade continua sendo bater a proteína do dia. Se ficar faltando, a última refeição é um bom lugar pra completar.
+Vale a ressalva dos próprios autores: é um estudo exploratório, com pouca gente. E o remédio ainda subiu o colesterol. Ninguém deve usar isso pra tomar ou evitar remédio. A mensagem que fica é outra: o treino muda a gordura por sinais químicos, não só pela conta de calorias. E IL-6 alta o tempo todo, como na obesidade, é uma situação bem diferente do pico que o treino provoca.
 
-Salva pra lembrar na hora do lanche da noite.
+Manda pra quem treina só pra gastar caloria.
 
 Referências
-Res PT et al. Med Sci Sports Exerc, 2012. doi.org/10.1249/MSS.0b013e31824cc363
-Snijders T et al. Front Nutr, 2019. doi.org/10.3389/fnut.2019.00017
-Reis CEG et al. J Sci Med Sport, 2021. doi.org/10.1016/j.jsams.2020.07.016
+Wedell-Neergaard AS et al. Cell Metab, 2019. doi.org/10.1016/j.cmet.2018.12.007
+Pedersen BK et al. J Physiol, 2001. doi.org/10.1111/j.1469-7793.2001.0329c.xd
