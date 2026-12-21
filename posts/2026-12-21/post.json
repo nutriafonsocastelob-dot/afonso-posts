@@ -1,0 +1,57 @@
+{
+"slides": [
+{
+"tipo": "capa",
+"tag": "Composição corporal",
+"titulo": "Subiu 2 kg depois da ceia? Quase nada disso é *gordura*."
+},
+{
+"tipo": "texto",
+"tag": "O que a balança mede",
+"titulo": "A balança pesa *tudo* junto.",
+"corpo": "Gordura, músculo, osso, água e até a comida que ainda está no intestino.\n\nNo dia seguinte a uma refeição grande, boa parte do que sobe é comida, líquido e água guardada."
+},
+{
+"tipo": "texto",
+"tag": "O estoque do treino",
+"titulo": "Glicogênio: o carboidrato *guardado*.",
+"corpo": "O carboidrato que você come enche um estoque no músculo e no fígado, o glicogênio. É energia pronta pro treino.\n\nSó que esse estoque não vem sozinho: ele guarda água junto."
+},
+{
+"tipo": "imagem",
+"tag": "A água que vem junto",
+"titulo": "Cada grama leva pelo menos *três* de água.",
+"imagem": "esquema-glicogenio.png",
+"legenda": "Encheu o estoque, a balança sobe. Gastou, ela desce."
+},
+{
+"tipo": "texto",
+"tag": "A conta da gordura",
+"titulo": "1 kg de gordura pede muita *sobra*.",
+"corpo": "Na conta mais usada, pra juntar 1 kg de gordura precisam sobrar perto de 7.700 calorias além do que o corpo gasta.\n\nÉ comida demais pra caber numa noite só."
+},
+{
+"tipo": "texto",
+"tag": "E as festas?",
+"titulo": "O ganho é *pequeno*. Mas costuma ficar.",
+"corpo": "Em média, os adultos ganham menos de um quilo entre o fim de um ano e o começo do outro.\n\nO detalhe: esse pouco muitas vezes não sai depois e pode ir somando de um ano pro outro."
+},
+{
+"tipo": "lista",
+"tag": "Na prática",
+"titulo": "Pra passar as festas *tranquilo*:",
+"itens": [
+"Não leve a sério a balança do dia seguinte",
+"Volte à rotina na próxima refeição, sem jejum de castigo",
+"Mantenha o treino nos dias de festa, quando der",
+"O que muda o corpo é a soma de semanas, não uma noite"
+]
+},
+{
+"tipo": "final",
+"titulo": "Uma noite não muda seu corpo. A *rotina*, sim.",
+"corpo": "As referências estão na legenda.",
+"cta": "Manda pra quem vai se pesar no dia 26"
+}
+]
+}
