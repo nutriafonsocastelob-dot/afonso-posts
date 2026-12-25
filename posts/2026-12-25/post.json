@@ -1,0 +1,58 @@
+{
+"slides": [
+{
+"tipo": "capa",
+"tag": "Ferro e treino",
+"titulo": "Depois de um treino longo, seu corpo *absorve menos* ferro da comida.",
+"sub": "Quem fecha a porta é um hormônio."
+},
+{
+"tipo": "texto",
+"tag": "Por que importa",
+"titulo": "Ferro é o que leva *oxigênio* ao músculo.",
+"corpo": "Ele faz parte da hemoglobina, a proteína do sangue que carrega o oxigênio dos pulmões até os músculos.\n\nCom pouco ferro, o fôlego cai e o cansaço chega mais cedo no treino."
+},
+{
+"tipo": "texto",
+"tag": "O porteiro",
+"titulo": "A *hepcidina* controla a porta do ferro.",
+"corpo": "É um hormônio produzido no fígado. Quando ela sobe, o intestino segura o ferro da comida e deixa passar menos para o sangue.\n\nÉ uma trava de proteção: assim o corpo evita acumular ferro demais."
+},
+{
+"tipo": "texto",
+"tag": "O treino",
+"titulo": "Esforço longo faz a hepcidina *subir*.",
+"corpo": "Durante o esforço, o músculo solta IL-6, a mesma molécula que já apareceu aqui no perfil. Ela chega ao fígado, que passa a produzir mais hepcidina.\n\nNas horas seguintes ao treino, a porta do ferro fica mais fechada."
+},
+{
+"tipo": "imagem",
+"tag": "Quanto muda",
+"titulo": "Da mesma refeição, cerca de *um terço* a menos.",
+"imagem": "esquema-ferro.png",
+"legenda": "Parte do ferro de uma refeição que foi absorvida."
+},
+{
+"tipo": "texto",
+"tag": "Outra surpresa",
+"titulo": "O próprio ferro também *fecha* a porta.",
+"corpo": "Um comprimido de ferro também faz a hepcidina subir. Tomado todo dia, ela fica mais alta.\n\nEm mulheres com estoque baixo, tomar em dias alternados fez o corpo aproveitar mais ferro de cada dose."
+},
+{
+"tipo": "lista",
+"tag": "Na prática",
+"titulo": "O que isso *muda*:",
+"itens": [
+"Treino longo reduz, por algumas horas, o ferro que a comida entrega",
+"Ferro não é pra tomar por conta própria: em excesso também faz mal",
+"Dose, horário e frequência se decidem com exame e acompanhamento",
+"Treina muito e vive cansado? Vale checar o estoque de ferro"
+]
+},
+{
+"tipo": "final",
+"titulo": "O treino mexe até na *porta* por onde o ferro entra.",
+"corpo": "As referências estão na legenda.",
+"cta": "Manda pra quem corre longas distâncias"
+}
+]
+}
