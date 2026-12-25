@@ -2,51 +2,57 @@
 "slides": [
 {
 "tipo": "capa",
-"tag": "Ferro e treino",
-"titulo": "Depois de um treino longo, seu corpo *aproveita menos* o ferro da comida.",
-"sub": "Por algumas horas."
+"tag": "Café e treino",
+"titulo": "O café antes do treino não cria energia. Ele *disfarça o cansaço*.",
+"sub": "E em algumas pessoas pode até atrapalhar."
 },
 {
 "tipo": "texto",
-"tag": "Pra que serve",
-"titulo": "O ferro leva o *oxigênio* pelo sangue.",
-"corpo": "É ele que ajuda o sangue a levar o oxigênio até os músculos.\n\nQuando falta ferro, a pessoa cansa mais rápido, no treino e no dia a dia."
+"tag": "O sinal do cansaço",
+"titulo": "O cérebro tem *fechaduras* para o cansaço.",
+"corpo": "Existe uma substância chamada adenosina que funciona como um sinal de cansaço.\n\nQuando ela se encaixa nessas fechaduras do cérebro, o corpo pede pra desacelerar."
 },
 {
 "tipo": "texto",
-"tag": "A porta",
-"titulo": "O corpo tem uma *porta* pro ferro.",
-"corpo": "Nem todo ferro que você come entra no sangue. O próprio corpo controla quanto deixa passar.\n\nQuem abre e fecha essa porta é um hormônio feito no fígado."
-},
-{
-"tipo": "texto",
-"tag": "O que o treino faz",
-"titulo": "Treino longo deixa a porta *mais fechada*.",
-"corpo": "Num esforço longo, como uma corrida de quase duas horas, o músculo manda um sinal pro fígado.\n\nO fígado responde fechando um pouco a porta. Por algumas horas, entra menos ferro da comida."
-},
-{
-"tipo": "imagem",
-"tag": "Quanto muda",
-"titulo": "Da mesma refeição, cerca de *um terço* a menos.",
-"imagem": "esquema-ferro.png",
-"legenda": "Quanto do ferro da refeição o corpo aproveitou."
+"tag": "O truque",
+"titulo": "A cafeína *ocupa* o lugar desse sinal.",
+"corpo": "Ela tem um formato parecido e encaixa nas mesmas fechaduras, só que sem dar o recado de cansaço.\n\nResultado: o esforço parece mais leve e dá pra render um pouco mais."
 },
 {
 "tipo": "lista",
-"tag": "Na prática",
-"titulo": "O que isso *muda*:",
+"tag": "Onde ajuda",
+"titulo": "Onde ela mais *ajuda*:",
 "itens": [
-"Não é motivo pra treinar menos",
-"Comer bem ao longo do dia continua sendo o principal",
-"Ferro em cápsula só com exame e orientação: em excesso faz mal",
-"Treina muito e vive cansado? Vale pedir pra checar o ferro"
+"Treinos longos, como corrida e pedal",
+"Força e repetições na musculação",
+"Tiros, saltos e arremessos",
+"Atenção e foco"
 ]
 },
 {
+"tipo": "texto",
+"tag": "Quanto e quando",
+"titulo": "Mais cafeína não é *mais* resultado.",
+"corpo": "Os estudos costumam usar de 3 a 6 mg por quilo de peso, cerca de uma hora antes. Pra quem pesa 70 kg, dá de 210 a 420 mg.\n\nDoses bem maiores não ajudam mais e trazem mais efeitos colaterais."
+},
+{
+"tipo": "imagem",
+"tag": "A genética",
+"titulo": "Mesma dose, *resultados opostos*.",
+"imagem": "esquema-cafeina.png",
+"legenda": "Tempo de prova com a mesma dose de cafeína, conforme a genética."
+},
+{
+"tipo": "texto",
+"tag": "Na prática",
+"titulo": "Se o café te deixa *pior*, não é frescura.",
+"corpo": "Tem gente que quebra a cafeína devagar e sente mais os efeitos ruins.\n\nE ela fica horas no corpo: metade ainda está lá de 4 a 6 horas depois. Café pro treino da noite pode cobrar no sono."
+},
+{
 "tipo": "final",
-"titulo": "Treinar muda até o que o corpo *aproveita* da comida.",
-"corpo": "A referência está na legenda.",
-"cta": "Manda pra quem corre longas distâncias"
+"titulo": "O café não te dá energia. Ele muda como o cérebro *sente* o cansaço.",
+"corpo": "As referências estão na legenda.",
+"cta": "Manda pra quem não treina sem café"
 }
 ]
 }
