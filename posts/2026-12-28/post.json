@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "tag": "Menopausa e corpo",
+   "titulo": "Na menopausa, a balança quase não avisa. O que muda é *do que o corpo é feito*.",
+   "sub": "E essa troca começa antes da última menstruação."
+  },
+  {
+   "tipo": "texto",
+   "tag": "A balança",
+   "titulo": "O peso sobe devagar, no *mesmo ritmo* de antes.",
+   "corpo": "Na meia-idade, muitas mulheres ganham um pouco de peso a cada ano. Quando chega a menopausa, esse ritmo não acelera.\n\nPor isso a balança não mostra o que está acontecendo por dentro."
+  },
+  {
+   "tipo": "imagem",
+   "tag": "Por dentro",
+   "titulo": "A gordura passa a subir *quase o dobro*.",
+   "imagem": "grafico-composicao.png",
+   "legenda": "Média por ano, antes e durante a transição para a menopausa."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Massa magra",
+   "titulo": "E a massa magra, que ainda subia, *começa a cair*.",
+   "corpo": "Massa magra é tudo o que não é gordura: músculo, osso, órgãos e água.\n\nA perda em quilos é pequena. Mas, somada ao ganho de gordura, a proporção do corpo muda em poucos anos."
+  },
+  {
+   "tipo": "lista",
+   "tag": "Quando acontece",
+   "titulo": "A janela da *mudança*:",
+   "itens": [
+    "Começa uns 2 anos antes da última menstruação",
+    "Segue durante toda a transição",
+    "Estabiliza 1 a 2 anos depois dela",
+    "Não é só a idade: o ritmo muda nessa fase"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "tag": "O que ajuda",
+   "titulo": "O treino *mexe* nessa balança interna.",
+   "corpo": "Depois da menopausa, o exercício regular diminui gordura, inclusive a que fica entre os órgãos, e aumenta massa magra.\n\nO aeróbico ajuda mais na gordura. A musculação, mais no músculo. Combinar os dois pega as duas frentes."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Na prática",
+   "titulo": "Olhe *além do peso*.",
+   "corpo": "Nessa fase, medida da cintura, força e composição corporal dizem mais que a balança.\n\nCada mulher vive a transição de um jeito. Vale ter acompanhamento médico e nutricional."
+  },
+  {
+   "tipo": "final",
+   "titulo": "A menopausa muda menos o peso e mais *a composição* do corpo.",
+   "corpo": "As referências estão na legenda.",
+   "cta": "Manda pra quem está nessa fase"
+  }
+ ]
+}
