@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "tag": "Sono e dieta",
+   "titulo": "Dormindo pouco, a balança desce igual. Mas *o que sai* do corpo muda.",
+   "sub": "O sono ajuda a decidir se você perde gordura ou músculo."
+  },
+  {
+   "tipo": "texto",
+   "tag": "O teste",
+   "titulo": "Mesma dieta, *mesmo peso* perdido.",
+   "corpo": "Pesquisadores colocaram pessoas em dieta por duas semanas dormindo bem e, em outra fase, duas semanas dormindo pouco.\n\nA balança desceu quase igual nas duas fases. A diferença estava no que o corpo perdeu."
+  },
+  {
+   "tipo": "imagem",
+   "tag": "O que saiu",
+   "titulo": "Com pouco sono, saiu *menos gordura* e mais massa magra.",
+   "imagem": "grafico-sono.png",
+   "legenda": "Perda média em duas semanas de dieta, em cada fase."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Por quê",
+   "titulo": "Noite curta deixa a fome *mais alta*.",
+   "corpo": "Dormindo pouco, o corpo produz mais grelina, o hormônio que avisa o cérebro que é hora de comer.\n\nO gasto de energia em repouso caiu, e o corpo passou a usar um pouco menos de gordura como combustível."
+  },
+  {
+   "tipo": "texto",
+   "tag": "No músculo",
+   "titulo": "Uma noite em claro já *freia* o músculo.",
+   "corpo": "Depois de uma noite sem dormir, o músculo fabricou quase 20% menos proteína.\n\nO cortisol, hormônio do estresse, subiu. A testosterona caiu. O ambiente fica mais favorável a quebrar do que a construir."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pouco a pouco",
+   "titulo": "Até *1 hora* a menos pode pesar.",
+   "corpo": "Dormir cerca de uma hora a menos, cinco noites por semana, durante dois meses de dieta, fez a gordura ser uma parte menor do peso perdido.\n\nO efeito foi menor que o das noites bem curtas e ainda precisa ser confirmado."
+  },
+  {
+   "tipo": "lista",
+   "tag": "Na prática",
+   "titulo": "Se o objetivo é *perder gordura*:",
+   "itens": [
+    "Conte o sono como parte do plano, junto com treino e comida",
+    "Depois de uma noite ruim, espere mais fome e deixe as refeições do dia planejadas",
+    "Acompanhe a composição corporal, não só o peso"
+   ]
+  },
+  {
+   "tipo": "final",
+   "titulo": "Na dieta, o sono ajuda a decidir *o que* o corpo perde.",
+   "corpo": "As referências estão na legenda.",
+   "cta": "Manda pra quem começou a dieta este ano"
+  }
+ ]
+}
